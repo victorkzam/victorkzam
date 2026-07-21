@@ -8,4 +8,4 @@ Currently building production AI/agent systems and the evals that certify them.
 
 Most of the production LLM/agent work lives in private company repos. This profile shows what can be shown publicly.
 
-[workout-plan-tracker](https://github.com/victorkzam/workout-plan-tracker) · [LinkedIn](https://www.linkedin.com/in/victorkzam/)
+[claude-code-setup](https://github.com/victorkzam/claude-code-setup) · [workout-plan-tracker](https://github.com/victorkzam/workout-plan-tracker) · [LinkedIn](https://www.linkedin.com/in/victorkzam/)
